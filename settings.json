@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "solocloud.host",
-    "port": 25565,
+    "ip": "playrisesmp.aternos.me",
+    "port": 64290,
     "version": "1.20.1",
     "try-creative": false
   },
